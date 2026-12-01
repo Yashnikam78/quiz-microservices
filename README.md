@@ -34,7 +34,7 @@ Each service has its **own PostgreSQL database** — this is intentional and ref
 
 ## Tech Stack
 
-- **Java 23**, **Spring Boot 4**
+- **JAVA 21**, **Spring Boot 4**
 - **Spring Cloud Netflix Eureka** (service discovery)
 - **Spring Cloud OpenFeign** (declarative REST client for service-to-service calls)
 - **Spring Data JPA** + **Hibernate** (PostgreSQL)
@@ -65,7 +65,7 @@ Each service has its **own PostgreSQL database** — this is intentional and ref
 
 ### Prerequisites
 
-- Java 23
+- JAVA 21
 - PostgreSQL running locally, with two databases created: `db` (for question-service) and `quizdb` (for quiz-service)
 - Maven (or use each service's included `mvnw` wrapper)
 
